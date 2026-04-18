@@ -1,0 +1,234 @@
+[
+  {
+    "patient_id": "P001",
+    "hospital_id": "H20240001",
+    "record_date": "2024-03-15",
+    "note_type": "首次病程",
+    "paragraphs": ["患者因转移性右下腹痛8小时入院", "查体：右下腹麦氏点压痛阳性，轻度肌紧张", "既往史：既往体健，否认高血压、糖尿病病史"],
+    "paragraph_types": ["CURRENT", "CURRENT", "HISTORY"]
+  },
+  {
+    "patient_id": "P001",
+    "hospital_id": "H20240001",
+    "record_date": "2024-03-16",
+    "note_type": "日常病程",
+    "paragraphs": ["患者诉腹痛减轻，体温正常", "查体：腹部无明显压痛，肠鸣音正常"],
+    "paragraph_types": ["CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P001",
+    "hospital_id": "H20240001",
+    "record_date": "2024-03-18",
+    "note_type": "日常病程",
+    "paragraphs": ["患者一般情况好，进食流质无不适", "查体：腹部平软，无压痛"],
+    "paragraph_types": ["CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P002",
+    "hospital_id": "H20240002",
+    "record_date": "2024-03-16",
+    "note_type": "首次病程",
+    "paragraphs": ["患者因上腹部饱胀不适3天入院", "无恶心呕吐，无发热", "既往史：平素体健"],
+    "paragraph_types": ["CURRENT", "CURRENT", "HISTORY"]
+  },
+  {
+    "patient_id": "P002",
+    "hospital_id": "H20240002",
+    "record_date": "2024-03-17",
+    "note_type": "日常病程",
+    "paragraphs": ["患者仍诉腹胀，查体无明显阳性体征"],
+    "paragraph_types": ["CURRENT"]
+  },
+  {
+    "patient_id": "P002",
+    "hospital_id": "H20240002",
+    "record_date": "2024-03-19",
+    "note_type": "日常病程",
+    "paragraphs": ["患者腹胀无明显缓解，建议进一步检查"],
+    "paragraph_types": ["CURRENT"]
+  },
+  {
+    "patient_id": "P002",
+    "hospital_id": "H20240002",
+    "record_date": "2024-03-21",
+    "note_type": "日常病程",
+    "paragraphs": ["患者一般情况可，继续观察"],
+    "paragraph_types": ["CURRENT"]
+  },
+  {
+    "patient_id": "P003",
+    "hospital_id": "H20240003",
+    "record_date": "2024-03-10",
+    "note_type": "首次病程",
+    "paragraphs": ["患者因发现血压升高1年入院", "最高BP180/100mmHg", "病史：平素血压控制欠佳"],
+    "paragraph_types": ["CURRENT", "CURRENT", "HISTORY"]
+  },
+  {
+    "patient_id": "P003",
+    "hospital_id": "H20240003",
+    "record_date": "2024-03-11",
+    "note_type": "日常病程",
+    "paragraphs": ["患者血压偏高，继续降压治疗"],
+    "paragraph_types": ["CURRENT"]
+  },
+  {
+    "patient_id": "P003",
+    "hospital_id": "H20240003",
+    "record_date": "2024-03-13",
+    "note_type": "日常病程",
+    "paragraphs": ["患者血压波动于150-160/90-95mmHg之间"],
+    "paragraph_types": ["CURRENT"]
+  },
+  {
+    "patient_id": "P004",
+    "hospital_id": "H20240004",
+    "record_date": "2024-03-12",
+    "note_type": "首次病程",
+    "paragraphs": ["患者因体检发现胆囊结石入院", "无腹痛、黄疸症状", "曾于5年前体检发现胆囊结石，未治疗"],
+    "paragraph_types": ["CURRENT", "CURRENT", "HISTORY"]
+  },
+  {
+    "patient_id": "P004",
+    "hospital_id": "H20240004",
+    "record_date": "2024-03-13",
+    "note_type": "上级医师查房",
+    "paragraphs": ["上级医师查看患者：结合病史及辅检，胆囊结石诊断明确，暂无手术指征，建议定期复查"],
+    "paragraph_types": ["CURRENT"]
+  },
+  {
+    "patient_id": "P005",
+    "hospital_id": "H20240005",
+    "record_date": "2024-03-08",
+    "note_type": "首次病程",
+    "paragraphs": ["患者因咳嗽、咳痰3天入院", "发热最高38.5°C", "双肺呼吸音粗，右下肺可闻及湿啰音"],
+    "paragraph_types": ["CURRENT", "CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P005",
+    "hospital_id": "H20240005",
+    "record_date": "2024-03-09",
+    "note_type": "日常病程",
+    "paragraphs": ["患者仍有咳嗽，少量黄痰", "体温37.8°C", "继续抗感染治疗"],
+    "paragraph_types": ["CURRENT", "CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P005",
+    "hospital_id": "H20240005",
+    "record_date": "2024-03-11",
+    "note_type": "日常病程",
+    "paragraphs": ["患者咳嗽减轻，体温正常", "复查胸片：右下肺炎症较前吸收"],
+    "paragraph_types": ["CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P006",
+    "hospital_id": "H20240006",
+    "record_date": "2024-03-20",
+    "note_type": "首次病程",
+    "paragraphs": ["患者因持续性胸骨后压榨样疼痛2小时入院", "急诊心电图：V1-V4导联ST段弓背向上抬高", "诊断急性前壁心肌梗死明确"],
+    "paragraph_types": ["CURRENT", "CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P006",
+    "hospital_id": "H20240006",
+    "record_date": "2024-03-20",
+    "note_type": "日常病程",
+    "paragraphs": ["患者行急诊PCI术，植入支架1枚", "术后胸痛明显缓解"],
+    "paragraph_types": ["CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P006",
+    "hospital_id": "H20240006",
+    "record_date": "2024-03-22",
+    "note_type": "日常病程",
+    "paragraphs": ["患者一般情况好，无胸闷胸痛", "心率平稳，律齐"],
+    "paragraph_types": ["CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P007",
+    "hospital_id": "H20240007",
+    "record_date": "2024-03-05",
+    "note_type": "首次病程",
+    "paragraphs": ["患者因左侧肢体无力1天入院", "头颅CT：右侧基底节区脑梗死", "既往史：既往体健，否认高血压、糖尿病病史"],
+    "paragraph_types": ["CURRENT", "CURRENT", "HISTORY"]
+  },
+  {
+    "patient_id": "P007",
+    "hospital_id": "H20240007",
+    "record_date": "2024-03-06",
+    "note_type": "日常病程",
+    "paragraphs": ["患者左侧肢体无力较前好转", "可自行行走"],
+    "paragraph_types": ["CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P007",
+    "hospital_id": "H20240007",
+    "record_date": "2024-03-08",
+    "note_type": "日常病程",
+    "paragraphs": ["患者一般情况好，肢体功能恢复中"],
+    "paragraph_types": ["CURRENT"]
+  },
+  {
+    "patient_id": "P008",
+    "hospital_id": "H20240008",
+    "record_date": "2024-03-18",
+    "note_type": "首次病程",
+    "paragraphs": ["患者因大便习惯改变2月入院", "肠镜：结肠癌伴不全梗阻", "病理：腺癌"],
+    "paragraph_types": ["CURRENT", "CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P008",
+    "hospital_id": "H20240008",
+    "record_date": "2024-03-19",
+    "note_type": "日常病程",
+    "paragraphs": ["患者完善术前检查，无手术禁忌"],
+    "paragraph_types": ["CURRENT"]
+  },
+  {
+    "patient_id": "P008",
+    "hospital_id": "H20240008",
+    "record_date": "2024-03-21",
+    "note_type": "上级医师查房",
+    "paragraphs": ["结合病史及辅检，结肠癌诊断明确，限期手术治疗"],
+    "paragraph_types": ["CURRENT"]
+  },
+  {
+    "patient_id": "P009",
+    "hospital_id": "H20240009",
+    "record_date": "2024-03-22",
+    "note_type": "首次病程",
+    "paragraphs": ["患者因常规体检入院", "既往史：体健"],
+    "paragraph_types": ["CURRENT", "HISTORY"]
+  },
+  {
+    "patient_id": "P009",
+    "hospital_id": "H20240009",
+    "record_date": "2024-03-23",
+    "note_type": "日常病程",
+    "paragraphs": ["患者一般情况良好，各项检查结果无明显异常"],
+    "paragraph_types": ["CURRENT"]
+  },
+  {
+    "patient_id": "P010",
+    "hospital_id": "H20240010",
+    "record_date": "2024-03-14",
+    "note_type": "首次病程",
+    "paragraphs": ["患者因腹痛1天入院", "腹痛位于脐周，后转移至下腹部", "既往史：平素体健"],
+    "paragraph_types": ["CURRENT", "CURRENT", "HISTORY"]
+  },
+  {
+    "patient_id": "P010",
+    "hospital_id": "H20240010",
+    "record_date": "2024-03-15",
+    "note_type": "日常病程",
+    "paragraphs": ["患者腹痛较前有所缓解", "查体腹部平软"],
+    "paragraph_types": ["CURRENT", "CURRENT"]
+  },
+  {
+    "patient_id": "P010",
+    "hospital_id": "H20240010",
+    "record_date": "2024-03-17",
+    "note_type": "日常病程",
+    "paragraphs": ["患者一般情况好，准备出院"],
+    "paragraph_types": ["CURRENT"]
+  }
+]

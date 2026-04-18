@@ -1,0 +1,82 @@
+[
+  {
+    "patient_id": "P001",
+    "hospital_id": "H20240001",
+    "admit_date": "2024-03-15",
+    "discharge_date": "2024-03-22",
+    "main_diagnosis": "急性阑尾炎 K35.9",
+    "other_diagnoses": ["单纯性阑尾炎 K35.9", "高血压 I10"]
+  },
+  {
+    "patient_id": "P002",
+    "hospital_id": "H20240002",
+    "admit_date": "2024-03-16",
+    "discharge_date": "2024-03-25",
+    "main_diagnosis": "急性胃炎 K29.1",
+    "other_diagnoses": []
+  },
+  {
+    "patient_id": "P003",
+    "hospital_id": "H20240003",
+    "admit_date": "2024-03-10",
+    "discharge_date": "2024-03-18",
+    "main_diagnosis": "高血压 I10",
+    "other_diagnoses": ["2型糖尿病 E11"]
+  },
+  {
+    "patient_id": "P004",
+    "hospital_id": "H20240004",
+    "admit_date": "2024-03-12",
+    "discharge_date": "2024-03-20",
+    "main_diagnosis": "胆囊结石 K80.2",
+    "other_diagnoses": ["慢性胆囊炎 K81.0"]
+  },
+  {
+    "patient_id": "P005",
+    "hospital_id": "H20240005",
+    "admit_date": "2024-03-08",
+    "discharge_date": "2024-03-15",
+    "main_diagnosis": "社区获得性肺炎 J18.9",
+    "other_diagnoses": ["急性支气管炎 J20.9"]
+  },
+  {
+    "patient_id": "P006",
+    "hospital_id": "H20240006",
+    "admit_date": "2024-03-20",
+    "discharge_date": "2024-03-28",
+    "main_diagnosis": "急性心肌梗死 I21.9",
+    "other_diagnoses": ["心绞痛 I25.8", "高血压 I10"]
+  },
+  {
+    "patient_id": "P007",
+    "hospital_id": "H20240007",
+    "admit_date": "2024-03-05",
+    "discharge_date": "2024-03-12",
+    "main_diagnosis": "脑梗死 I63.9",
+    "other_diagnoses": ["腔隙性脑梗死 I63.8", "高脂血症 E78.5"]
+  },
+  {
+    "patient_id": "P008",
+    "hospital_id": "H20240008",
+    "admit_date": "2024-03-18",
+    "discharge_date": "2024-03-26",
+    "main_diagnosis": "结肠癌 C18.9",
+    "other_diagnoses": ["肠梗阻 K56.7"]
+  },
+  {
+    "patient_id": "P009",
+    "hospital_id": "H20240009",
+    "admit_date": "2024-03-22",
+    "discharge_date": "2024-03-30",
+    "main_diagnosis": "其他随诊检查 Z00.0",
+    "other_diagnoses": []
+  },
+  {
+    "patient_id": "P010",
+    "hospital_id": "H20240010",
+    "admit_date": "2024-03-14",
+    "discharge_date": "2024-03-21",
+    "main_diagnosis": "急性阑尾炎 K35.9",
+    "other_diagnoses": []
+  }
+]

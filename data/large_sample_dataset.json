@@ -1,0 +1,6598 @@
+[
+  {
+    "patient_id": "P0001",
+    "hospital_id": "H202400001",
+    "admit_date": "2024-01-18",
+    "discharge_date": "2024-01-26",
+    "main_diagnosis": "急性胃炎 K29.1",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0001",
+        "hospital_id": "H202400001",
+        "record_date": "2024-01-18",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因呕吐入院",
+          "查体：呕吐阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0001",
+        "hospital_id": "H202400001",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胃不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0001",
+        "hospital_id": "H202400001",
+        "record_date": "2024-01-20",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，呕吐不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0001",
+        "hospital_id": "H202400001",
+        "record_date": "2024-01-21",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，饱胀不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0002",
+    "hospital_id": "H202400002",
+    "admit_date": "2024-01-10",
+    "discharge_date": "2024-01-22",
+    "main_diagnosis": "急性胆囊炎 K81.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0002",
+        "hospital_id": "H202400002",
+        "record_date": "2024-01-10",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因压痛入院",
+          "查体：压痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0002",
+        "hospital_id": "H202400002",
+        "record_date": "2024-01-11",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆囊不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0002",
+        "hospital_id": "H202400002",
+        "record_date": "2024-01-12",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0002",
+        "hospital_id": "H202400002",
+        "record_date": "2024-01-13",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，墨菲征不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0003",
+    "hospital_id": "H202400003",
+    "admit_date": "2024-01-31",
+    "discharge_date": "2024-02-06",
+    "main_diagnosis": "急性阑尾炎 K35.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0003",
+        "hospital_id": "H202400003",
+        "record_date": "2024-01-31",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因阑尾入院",
+          "查体：阑尾阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0003",
+        "hospital_id": "H202400003",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，麦氏点不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0003",
+        "hospital_id": "H202400003",
+        "record_date": "2024-02-02",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0004",
+    "hospital_id": "H202400004",
+    "admit_date": "2024-01-30",
+    "discharge_date": "2024-02-13",
+    "main_diagnosis": "急性胃炎 K29.1",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0004",
+        "hospital_id": "H202400004",
+        "record_date": "2024-01-30",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因饱胀入院",
+          "查体：饱胀阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0004",
+        "hospital_id": "H202400004",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，上腹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0004",
+        "hospital_id": "H202400004",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，上腹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0005",
+    "hospital_id": "H202400005",
+    "admit_date": "2024-01-27",
+    "discharge_date": "2024-02-04",
+    "main_diagnosis": "急性胃炎 K29.1",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0005",
+        "hospital_id": "H202400005",
+        "record_date": "2024-01-27",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因上腹入院",
+          "查体：上腹阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0005",
+        "hospital_id": "H202400005",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，呕吐不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0005",
+        "hospital_id": "H202400005",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，上腹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0005",
+        "hospital_id": "H202400005",
+        "record_date": "2024-01-30",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，上腹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0005",
+        "hospital_id": "H202400005",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，恶心不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0005",
+        "hospital_id": "H202400005",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胃不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0006",
+    "hospital_id": "H202400006",
+    "admit_date": "2024-01-23",
+    "discharge_date": "2024-02-01",
+    "main_diagnosis": "痔 K64.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0006",
+        "hospital_id": "H202400006",
+        "record_date": "2024-01-23",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肛门入院",
+          "查体：肛门阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0006",
+        "hospital_id": "H202400006",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，便血不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0006",
+        "hospital_id": "H202400006",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，便血不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0006",
+        "hospital_id": "H202400006",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，便血不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0007",
+    "hospital_id": "H202400007",
+    "admit_date": "2024-01-03",
+    "discharge_date": "2024-01-08",
+    "main_diagnosis": "腰椎间盘突出 M51.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0007",
+        "hospital_id": "H202400007",
+        "record_date": "2024-01-03",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因腰痛入院",
+          "查体：腰痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0007",
+        "hospital_id": "H202400007",
+        "record_date": "2024-01-04",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，突出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0007",
+        "hospital_id": "H202400007",
+        "record_date": "2024-01-05",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，突出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0007",
+        "hospital_id": "H202400007",
+        "record_date": "2024-01-06",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，突出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0007",
+        "hospital_id": "H202400007",
+        "record_date": "2024-01-07",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，下肢麻木不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0008",
+    "hospital_id": "H202400008",
+    "admit_date": "2024-01-13",
+    "discharge_date": "2024-01-19",
+    "main_diagnosis": "胃食管反流病 K21.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0008",
+        "hospital_id": "H202400008",
+        "record_date": "2024-01-13",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因烧心入院",
+          "查体：烧心阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0008",
+        "hospital_id": "H202400008",
+        "record_date": "2024-01-14",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胃酸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0008",
+        "hospital_id": "H202400008",
+        "record_date": "2024-01-15",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，反流不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0008",
+        "hospital_id": "H202400008",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，烧心不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0009",
+    "hospital_id": "H202400009",
+    "admit_date": "2024-01-23",
+    "discharge_date": "2024-01-28",
+    "main_diagnosis": "住院期间某种情况 Z98.8",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0009",
+        "hospital_id": "H202400009",
+        "record_date": "2024-01-23",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因常规检查入院",
+          "查体无明显异常",
+          ""
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0009",
+        "hospital_id": "H202400009",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0009",
+        "hospital_id": "H202400009",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0009",
+        "hospital_id": "H202400009",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0009",
+        "hospital_id": "H202400009",
+        "record_date": "2024-01-27",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0009",
+        "hospital_id": "H202400009",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0010",
+    "hospital_id": "H202400010",
+    "admit_date": "2024-01-12",
+    "discharge_date": "2024-01-17",
+    "main_diagnosis": "急性胃炎 K29.1",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0010",
+        "hospital_id": "H202400010",
+        "record_date": "2024-01-12",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因呕吐入院",
+          "查体：呕吐阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0010",
+        "hospital_id": "H202400010",
+        "record_date": "2024-01-13",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，恶心不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0010",
+        "hospital_id": "H202400010",
+        "record_date": "2024-01-14",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，呕吐不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0010",
+        "hospital_id": "H202400010",
+        "record_date": "2024-01-15",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胃不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0010",
+        "hospital_id": "H202400010",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，上腹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0010",
+        "hospital_id": "H202400010",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，恶心不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0011",
+    "hospital_id": "H202400011",
+    "admit_date": "2024-01-26",
+    "discharge_date": "2024-01-31",
+    "main_diagnosis": "痔 K64.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0011",
+        "hospital_id": "H202400011",
+        "record_date": "2024-01-26",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肛门入院",
+          "查体：肛门阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0011",
+        "hospital_id": "H202400011",
+        "record_date": "2024-01-27",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肛门不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0011",
+        "hospital_id": "H202400011",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脱出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0011",
+        "hospital_id": "H202400011",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，便血不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0011",
+        "hospital_id": "H202400011",
+        "record_date": "2024-01-30",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脱出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0012",
+    "hospital_id": "H202400012",
+    "admit_date": "2024-01-18",
+    "discharge_date": "2024-01-30",
+    "main_diagnosis": "痔 K64.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0012",
+        "hospital_id": "H202400012",
+        "record_date": "2024-01-18",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因痔入院",
+          "查体：痔阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0012",
+        "hospital_id": "H202400012",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肛门不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0012",
+        "hospital_id": "H202400012",
+        "record_date": "2024-01-20",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，痔不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0013",
+    "hospital_id": "H202400013",
+    "admit_date": "2024-01-21",
+    "discharge_date": "2024-02-01",
+    "main_diagnosis": "急性心肌梗死 I21.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0013",
+        "hospital_id": "H202400013",
+        "record_date": "2024-01-21",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肌钙蛋白入院",
+          "查体：肌钙蛋白阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0013",
+        "hospital_id": "H202400013",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，心电图不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0013",
+        "hospital_id": "H202400013",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肌钙蛋白不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0014",
+    "hospital_id": "H202400014",
+    "admit_date": "2024-01-06",
+    "discharge_date": "2024-01-18",
+    "main_diagnosis": "急性阑尾炎 K35.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0014",
+        "hospital_id": "H202400014",
+        "record_date": "2024-01-06",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因阑尾入院",
+          "查体：阑尾阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0014",
+        "hospital_id": "H202400014",
+        "record_date": "2024-01-07",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，阑尾不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0014",
+        "hospital_id": "H202400014",
+        "record_date": "2024-01-08",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0015",
+    "hospital_id": "H202400015",
+    "admit_date": "2024-01-05",
+    "discharge_date": "2024-01-12",
+    "main_diagnosis": "胃食管反流病 K21.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0015",
+        "hospital_id": "H202400015",
+        "record_date": "2024-01-05",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因反流入院",
+          "查体：反流阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0015",
+        "hospital_id": "H202400015",
+        "record_date": "2024-01-06",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胃酸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0015",
+        "hospital_id": "H202400015",
+        "record_date": "2024-01-07",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，反流不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0016",
+    "hospital_id": "H202400016",
+    "admit_date": "2024-01-21",
+    "discharge_date": "2024-01-27",
+    "main_diagnosis": "泌尿系结石 N20.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0016",
+        "hospital_id": "H202400016",
+        "record_date": "2024-01-21",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肾绞痛入院",
+          "查体：肾绞痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0016",
+        "hospital_id": "H202400016",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，结石不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0016",
+        "hospital_id": "H202400016",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血尿不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0017",
+    "hospital_id": "H202400017",
+    "admit_date": "2024-01-20",
+    "discharge_date": "2024-02-01",
+    "main_diagnosis": "高血压 I10",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0017",
+        "hospital_id": "H202400017",
+        "record_date": "2024-01-20",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因高血压入院",
+          "查体：高血压阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0017",
+        "hospital_id": "H202400017",
+        "record_date": "2024-01-21",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，收缩压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0017",
+        "hospital_id": "H202400017",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，舒张压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0017",
+        "hospital_id": "H202400017",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0018",
+    "hospital_id": "H202400018",
+    "admit_date": "2024-01-18",
+    "discharge_date": "2024-02-01",
+    "main_diagnosis": "脑梗死 I63.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0018",
+        "hospital_id": "H202400018",
+        "record_date": "2024-01-18",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因脑梗入院",
+          "查体：脑梗阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0018",
+        "hospital_id": "H202400018",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脑梗不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0018",
+        "hospital_id": "H202400018",
+        "record_date": "2024-01-20",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脑梗不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0018",
+        "hospital_id": "H202400018",
+        "record_date": "2024-01-21",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，偏瘫不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0018",
+        "hospital_id": "H202400018",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，CT不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0018",
+        "hospital_id": "H202400018",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，偏瘫不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0019",
+    "hospital_id": "H202400019",
+    "admit_date": "2024-01-06",
+    "discharge_date": "2024-01-20",
+    "main_diagnosis": "胆囊结石 K80.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0019",
+        "hospital_id": "H202400019",
+        "record_date": "2024-01-06",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因胆绞痛入院",
+          "查体：胆绞痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0019",
+        "hospital_id": "H202400019",
+        "record_date": "2024-01-07",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，黄疸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0019",
+        "hospital_id": "H202400019",
+        "record_date": "2024-01-08",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，结石不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0019",
+        "hospital_id": "H202400019",
+        "record_date": "2024-01-09",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0019",
+        "hospital_id": "H202400019",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0020",
+    "hospital_id": "H202400020",
+    "admit_date": "2024-01-03",
+    "discharge_date": "2024-01-12",
+    "main_diagnosis": "糖尿病酮症酸中毒 E10.1",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0020",
+        "hospital_id": "H202400020",
+        "record_date": "2024-01-03",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因酮症入院",
+          "查体：酮症阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0020",
+        "hospital_id": "H202400020",
+        "record_date": "2024-01-04",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酮症不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0020",
+        "hospital_id": "H202400020",
+        "record_date": "2024-01-05",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血糖不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0020",
+        "hospital_id": "H202400020",
+        "record_date": "2024-01-06",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，意识障碍不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0020",
+        "hospital_id": "H202400020",
+        "record_date": "2024-01-07",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血糖不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0021",
+    "hospital_id": "H202400021",
+    "admit_date": "2024-01-30",
+    "discharge_date": "2024-02-05",
+    "main_diagnosis": "急性胆囊炎 K81.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0021",
+        "hospital_id": "H202400021",
+        "record_date": "2024-01-30",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因墨菲征入院",
+          "查体：墨菲征阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0021",
+        "hospital_id": "H202400021",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，墨菲征不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0021",
+        "hospital_id": "H202400021",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0021",
+        "hospital_id": "H202400021",
+        "record_date": "2024-02-02",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0021",
+        "hospital_id": "H202400021",
+        "record_date": "2024-02-03",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0022",
+    "hospital_id": "H202400022",
+    "admit_date": "2024-01-24",
+    "discharge_date": "2024-02-03",
+    "main_diagnosis": "急性阑尾炎 K35.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0022",
+        "hospital_id": "H202400022",
+        "record_date": "2024-01-24",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因麦氏点入院",
+          "查体：麦氏点阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0022",
+        "hospital_id": "H202400022",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，阑尾不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0022",
+        "hospital_id": "H202400022",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，右下腹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0023",
+    "hospital_id": "H202400023",
+    "admit_date": "2024-01-31",
+    "discharge_date": "2024-02-12",
+    "main_diagnosis": "痔 K64.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0023",
+        "hospital_id": "H202400023",
+        "record_date": "2024-01-31",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因痔入院",
+          "查体：痔阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0023",
+        "hospital_id": "H202400023",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，痔不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0023",
+        "hospital_id": "H202400023",
+        "record_date": "2024-02-02",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，痔不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0023",
+        "hospital_id": "H202400023",
+        "record_date": "2024-02-03",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脱出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0024",
+    "hospital_id": "H202400024",
+    "admit_date": "2024-01-08",
+    "discharge_date": "2024-01-17",
+    "main_diagnosis": "急性阑尾炎 K35.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0024",
+        "hospital_id": "H202400024",
+        "record_date": "2024-01-08",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因阑尾入院",
+          "查体：阑尾阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0024",
+        "hospital_id": "H202400024",
+        "record_date": "2024-01-09",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，右下腹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0024",
+        "hospital_id": "H202400024",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，右下腹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0025",
+    "hospital_id": "H202400025",
+    "admit_date": "2024-01-30",
+    "discharge_date": "2024-02-11",
+    "main_diagnosis": "社区获得性肺炎 J18.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0025",
+        "hospital_id": "H202400025",
+        "record_date": "2024-01-30",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肺部阴影入院",
+          "查体：肺部阴影阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0025",
+        "hospital_id": "H202400025",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，发热不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0025",
+        "hospital_id": "H202400025",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，咳嗽不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0025",
+        "hospital_id": "H202400025",
+        "record_date": "2024-02-02",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，咳嗽不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0025",
+        "hospital_id": "H202400025",
+        "record_date": "2024-02-03",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，咳嗽不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0025",
+        "hospital_id": "H202400025",
+        "record_date": "2024-02-04",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，发热不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0026",
+    "hospital_id": "H202400026",
+    "admit_date": "2024-01-11",
+    "discharge_date": "2024-01-18",
+    "main_diagnosis": "带状疱疹 B02.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0026",
+        "hospital_id": "H202400026",
+        "record_date": "2024-01-11",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因疼痛入院",
+          "查体：疼痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0026",
+        "hospital_id": "H202400026",
+        "record_date": "2024-01-12",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，皮疹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0026",
+        "hospital_id": "H202400026",
+        "record_date": "2024-01-13",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疼痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0026",
+        "hospital_id": "H202400026",
+        "record_date": "2024-01-14",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疼痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0027",
+    "hospital_id": "H202400027",
+    "admit_date": "2024-01-01",
+    "discharge_date": "2024-01-07",
+    "main_diagnosis": "腔隙性脑梗死 I63.8",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0027",
+        "hospital_id": "H202400027",
+        "record_date": "2024-01-01",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因CT入院",
+          "查体：CT阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0027",
+        "hospital_id": "H202400027",
+        "record_date": "2024-01-02",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，CT不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0027",
+        "hospital_id": "H202400027",
+        "record_date": "2024-01-03",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脑梗不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0027",
+        "hospital_id": "H202400027",
+        "record_date": "2024-01-04",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，CT不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0027",
+        "hospital_id": "H202400027",
+        "record_date": "2024-01-05",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，头晕不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0028",
+    "hospital_id": "H202400028",
+    "admit_date": "2024-01-15",
+    "discharge_date": "2024-01-21",
+    "main_diagnosis": "急性支气管炎 J20.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0028",
+        "hospital_id": "H202400028",
+        "record_date": "2024-01-15",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因咳痰入院",
+          "查体：咳痰阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0028",
+        "hospital_id": "H202400028",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，咳痰不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0028",
+        "hospital_id": "H202400028",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，咳痰不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0029",
+    "hospital_id": "H202400029",
+    "admit_date": "2024-01-23",
+    "discharge_date": "2024-01-29",
+    "main_diagnosis": "糖尿病酮症酸中毒 E10.1",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0029",
+        "hospital_id": "H202400029",
+        "record_date": "2024-01-23",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因酸中毒入院",
+          "查体：酸中毒阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0029",
+        "hospital_id": "H202400029",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酸中毒不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0029",
+        "hospital_id": "H202400029",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酸中毒不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0029",
+        "hospital_id": "H202400029",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，意识障碍不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0029",
+        "hospital_id": "H202400029",
+        "record_date": "2024-01-27",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酮症不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0030",
+    "hospital_id": "H202400030",
+    "admit_date": "2024-01-04",
+    "discharge_date": "2024-01-15",
+    "main_diagnosis": "腰椎间盘突出 M51.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0030",
+        "hospital_id": "H202400030",
+        "record_date": "2024-01-04",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因腰痛入院",
+          "查体：腰痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0030",
+        "hospital_id": "H202400030",
+        "record_date": "2024-01-05",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腰椎不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0030",
+        "hospital_id": "H202400030",
+        "record_date": "2024-01-06",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，下肢麻木不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0030",
+        "hospital_id": "H202400030",
+        "record_date": "2024-01-07",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，突出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0030",
+        "hospital_id": "H202400030",
+        "record_date": "2024-01-08",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腰痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0031",
+    "hospital_id": "H202400031",
+    "admit_date": "2024-01-15",
+    "discharge_date": "2024-01-22",
+    "main_diagnosis": "糖尿病酮症酸中毒 E10.1",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0031",
+        "hospital_id": "H202400031",
+        "record_date": "2024-01-15",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因糖尿病入院",
+          "查体：糖尿病阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0031",
+        "hospital_id": "H202400031",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，意识障碍不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0031",
+        "hospital_id": "H202400031",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，意识障碍不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0031",
+        "hospital_id": "H202400031",
+        "record_date": "2024-01-18",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，意识障碍不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0031",
+        "hospital_id": "H202400031",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酮症不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0032",
+    "hospital_id": "H202400032",
+    "admit_date": "2024-01-13",
+    "discharge_date": "2024-01-24",
+    "main_diagnosis": "痔 K64.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0032",
+        "hospital_id": "H202400032",
+        "record_date": "2024-01-13",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因脱出入院",
+          "查体：脱出阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0032",
+        "hospital_id": "H202400032",
+        "record_date": "2024-01-14",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肛门不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0032",
+        "hospital_id": "H202400032",
+        "record_date": "2024-01-15",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，痔不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0032",
+        "hospital_id": "H202400032",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脱出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0032",
+        "hospital_id": "H202400032",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肛门不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0033",
+    "hospital_id": "H202400033",
+    "admit_date": "2024-01-27",
+    "discharge_date": "2024-02-05",
+    "main_diagnosis": "住院期间某种情况 Z98.8",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0033",
+        "hospital_id": "H202400033",
+        "record_date": "2024-01-27",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因常规检查入院",
+          "查体无明显异常",
+          ""
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0033",
+        "hospital_id": "H202400033",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0033",
+        "hospital_id": "H202400033",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0033",
+        "hospital_id": "H202400033",
+        "record_date": "2024-01-30",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0034",
+    "hospital_id": "H202400034",
+    "admit_date": "2024-01-08",
+    "discharge_date": "2024-01-20",
+    "main_diagnosis": "胆囊结石 K80.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0034",
+        "hospital_id": "H202400034",
+        "record_date": "2024-01-08",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因胆绞痛入院",
+          "查体：胆绞痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0034",
+        "hospital_id": "H202400034",
+        "record_date": "2024-01-09",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆囊不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0034",
+        "hospital_id": "H202400034",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，黄疸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0034",
+        "hospital_id": "H202400034",
+        "record_date": "2024-01-11",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，黄疸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0034",
+        "hospital_id": "H202400034",
+        "record_date": "2024-01-12",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，结石不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0035",
+    "hospital_id": "H202400035",
+    "admit_date": "2024-01-26",
+    "discharge_date": "2024-02-02",
+    "main_diagnosis": "急性阑尾炎 K35.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0035",
+        "hospital_id": "H202400035",
+        "record_date": "2024-01-26",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因压痛入院",
+          "查体：压痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0035",
+        "hospital_id": "H202400035",
+        "record_date": "2024-01-27",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0035",
+        "hospital_id": "H202400035",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0035",
+        "hospital_id": "H202400035",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，阑尾不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0035",
+        "hospital_id": "H202400035",
+        "record_date": "2024-01-30",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，右下腹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0035",
+        "hospital_id": "H202400035",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，阑尾不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0036",
+    "hospital_id": "H202400036",
+    "admit_date": "2024-01-08",
+    "discharge_date": "2024-01-15",
+    "main_diagnosis": "胆囊结石 K80.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0036",
+        "hospital_id": "H202400036",
+        "record_date": "2024-01-08",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因胆囊入院",
+          "查体：胆囊阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0036",
+        "hospital_id": "H202400036",
+        "record_date": "2024-01-09",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，黄疸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0036",
+        "hospital_id": "H202400036",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0037",
+    "hospital_id": "H202400037",
+    "admit_date": "2024-01-24",
+    "discharge_date": "2024-02-03",
+    "main_diagnosis": "社区获得性肺炎 J18.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0037",
+        "hospital_id": "H202400037",
+        "record_date": "2024-01-24",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因发热入院",
+          "查体：发热阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0037",
+        "hospital_id": "H202400037",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺炎不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0037",
+        "hospital_id": "H202400037",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，发热不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0038",
+    "hospital_id": "H202400038",
+    "admit_date": "2024-01-11",
+    "discharge_date": "2024-01-24",
+    "main_diagnosis": "腔隙性脑梗死 I63.8",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0038",
+        "hospital_id": "H202400038",
+        "record_date": "2024-01-11",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因CT入院",
+          "查体：CT阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0038",
+        "hospital_id": "H202400038",
+        "record_date": "2024-01-12",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脑梗不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0038",
+        "hospital_id": "H202400038",
+        "record_date": "2024-01-13",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腔隙不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0038",
+        "hospital_id": "H202400038",
+        "record_date": "2024-01-14",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，CT不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0039",
+    "hospital_id": "H202400039",
+    "admit_date": "2024-01-16",
+    "discharge_date": "2024-01-22",
+    "main_diagnosis": "急性阑尾炎 K35.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0039",
+        "hospital_id": "H202400039",
+        "record_date": "2024-01-16",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因右下腹入院",
+          "查体：右下腹阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0039",
+        "hospital_id": "H202400039",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腹膜刺激征不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0039",
+        "hospital_id": "H202400039",
+        "record_date": "2024-01-18",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，麦氏点不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0039",
+        "hospital_id": "H202400039",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，阑尾不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0040",
+    "hospital_id": "H202400040",
+    "admit_date": "2024-01-17",
+    "discharge_date": "2024-01-31",
+    "main_diagnosis": "住院期间某种情况 Z98.8",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0040",
+        "hospital_id": "H202400040",
+        "record_date": "2024-01-17",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因常规检查入院",
+          "查体无明显异常",
+          ""
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0040",
+        "hospital_id": "H202400040",
+        "record_date": "2024-01-18",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0040",
+        "hospital_id": "H202400040",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0040",
+        "hospital_id": "H202400040",
+        "record_date": "2024-01-20",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0040",
+        "hospital_id": "H202400040",
+        "record_date": "2024-01-21",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0041",
+    "hospital_id": "H202400041",
+    "admit_date": "2024-01-28",
+    "discharge_date": "2024-02-05",
+    "main_diagnosis": "胆囊结石 K80.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0041",
+        "hospital_id": "H202400041",
+        "record_date": "2024-01-28",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因黄疸入院",
+          "查体：黄疸阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0041",
+        "hospital_id": "H202400041",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，结石不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0041",
+        "hospital_id": "H202400041",
+        "record_date": "2024-01-30",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆囊不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0041",
+        "hospital_id": "H202400041",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0041",
+        "hospital_id": "H202400041",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆囊不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0042",
+    "hospital_id": "H202400042",
+    "admit_date": "2024-01-20",
+    "discharge_date": "2024-01-29",
+    "main_diagnosis": "腹股沟疝 K40.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0042",
+        "hospital_id": "H202400042",
+        "record_date": "2024-01-20",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因嵌顿入院",
+          "查体：嵌顿阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0042",
+        "hospital_id": "H202400042",
+        "record_date": "2024-01-21",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疝不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0042",
+        "hospital_id": "H202400042",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，可复性不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0043",
+    "hospital_id": "H202400043",
+    "admit_date": "2024-01-24",
+    "discharge_date": "2024-02-03",
+    "main_diagnosis": "糖尿病酮症酸中毒 E10.1",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0043",
+        "hospital_id": "H202400043",
+        "record_date": "2024-01-24",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因血糖入院",
+          "查体：血糖阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0043",
+        "hospital_id": "H202400043",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，糖尿病不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0043",
+        "hospital_id": "H202400043",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酮症不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0043",
+        "hospital_id": "H202400043",
+        "record_date": "2024-01-27",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酸中毒不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0043",
+        "hospital_id": "H202400043",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，意识障碍不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0043",
+        "hospital_id": "H202400043",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酸中毒不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0044",
+    "hospital_id": "H202400044",
+    "admit_date": "2024-01-15",
+    "discharge_date": "2024-01-27",
+    "main_diagnosis": "痔 K64.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0044",
+        "hospital_id": "H202400044",
+        "record_date": "2024-01-15",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因脱出入院",
+          "查体：脱出阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0044",
+        "hospital_id": "H202400044",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脱出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0044",
+        "hospital_id": "H202400044",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，痔不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0044",
+        "hospital_id": "H202400044",
+        "record_date": "2024-01-18",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肛门不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0045",
+    "hospital_id": "H202400045",
+    "admit_date": "2024-01-01",
+    "discharge_date": "2024-01-11",
+    "main_diagnosis": "急性胃炎 K29.1",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0045",
+        "hospital_id": "H202400045",
+        "record_date": "2024-01-01",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因恶心入院",
+          "查体：恶心阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0045",
+        "hospital_id": "H202400045",
+        "record_date": "2024-01-02",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胃不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0045",
+        "hospital_id": "H202400045",
+        "record_date": "2024-01-03",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胃不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0046",
+    "hospital_id": "H202400046",
+    "admit_date": "2024-01-23",
+    "discharge_date": "2024-01-30",
+    "main_diagnosis": "胆囊结石 K80.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0046",
+        "hospital_id": "H202400046",
+        "record_date": "2024-01-23",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因黄疸入院",
+          "查体：黄疸阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0046",
+        "hospital_id": "H202400046",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，黄疸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0046",
+        "hospital_id": "H202400046",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0046",
+        "hospital_id": "H202400046",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0047",
+    "hospital_id": "H202400047",
+    "admit_date": "2024-01-02",
+    "discharge_date": "2024-01-13",
+    "main_diagnosis": "肺栓塞 I26.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0047",
+        "hospital_id": "H202400047",
+        "record_date": "2024-01-02",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因呼吸困难入院",
+          "查体：呼吸困难阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0047",
+        "hospital_id": "H202400047",
+        "record_date": "2024-01-03",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胸痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0047",
+        "hospital_id": "H202400047",
+        "record_date": "2024-01-04",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胸痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0047",
+        "hospital_id": "H202400047",
+        "record_date": "2024-01-05",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胸痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0047",
+        "hospital_id": "H202400047",
+        "record_date": "2024-01-06",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，呼吸困难不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0048",
+    "hospital_id": "H202400048",
+    "admit_date": "2024-01-15",
+    "discharge_date": "2024-01-28",
+    "main_diagnosis": "胆囊结石 K80.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0048",
+        "hospital_id": "H202400048",
+        "record_date": "2024-01-15",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因结石入院",
+          "查体：结石阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0048",
+        "hospital_id": "H202400048",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆囊不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0048",
+        "hospital_id": "H202400048",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，结石不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0048",
+        "hospital_id": "H202400048",
+        "record_date": "2024-01-18",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，黄疸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0049",
+    "hospital_id": "H202400049",
+    "admit_date": "2024-01-25",
+    "discharge_date": "2024-02-01",
+    "main_diagnosis": "急性胆囊炎 K81.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0049",
+        "hospital_id": "H202400049",
+        "record_date": "2024-01-25",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因发热入院",
+          "查体：发热阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0049",
+        "hospital_id": "H202400049",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0049",
+        "hospital_id": "H202400049",
+        "record_date": "2024-01-27",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，墨菲征不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0049",
+        "hospital_id": "H202400049",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，发热不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0050",
+    "hospital_id": "H202400050",
+    "admit_date": "2024-01-27",
+    "discharge_date": "2024-02-10",
+    "main_diagnosis": "急性胆囊炎 K81.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0050",
+        "hospital_id": "H202400050",
+        "record_date": "2024-01-27",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因胆囊入院",
+          "查体：胆囊阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0050",
+        "hospital_id": "H202400050",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆囊不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0050",
+        "hospital_id": "H202400050",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆囊不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0051",
+    "hospital_id": "H202400051",
+    "admit_date": "2024-01-28",
+    "discharge_date": "2024-02-06",
+    "main_diagnosis": "社区获得性肺炎 J18.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0051",
+        "hospital_id": "H202400051",
+        "record_date": "2024-01-28",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肺部阴影入院",
+          "查体：肺部阴影阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0051",
+        "hospital_id": "H202400051",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺炎不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0051",
+        "hospital_id": "H202400051",
+        "record_date": "2024-01-30",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺炎不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0051",
+        "hospital_id": "H202400051",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，发热不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0051",
+        "hospital_id": "H202400051",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺炎不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0051",
+        "hospital_id": "H202400051",
+        "record_date": "2024-02-02",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，咳嗽不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0052",
+    "hospital_id": "H202400052",
+    "admit_date": "2024-01-31",
+    "discharge_date": "2024-02-10",
+    "main_diagnosis": "高血压 I10",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0052",
+        "hospital_id": "H202400052",
+        "record_date": "2024-01-31",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因血压入院",
+          "查体：血压阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0052",
+        "hospital_id": "H202400052",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，舒张压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0052",
+        "hospital_id": "H202400052",
+        "record_date": "2024-02-02",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，高血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0052",
+        "hospital_id": "H202400052",
+        "record_date": "2024-02-03",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，收缩压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0052",
+        "hospital_id": "H202400052",
+        "record_date": "2024-02-04",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0053",
+    "hospital_id": "H202400053",
+    "admit_date": "2024-01-10",
+    "discharge_date": "2024-01-22",
+    "main_diagnosis": "泌尿系结石 N20.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0053",
+        "hospital_id": "H202400053",
+        "record_date": "2024-01-10",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肾绞痛入院",
+          "查体：肾绞痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0053",
+        "hospital_id": "H202400053",
+        "record_date": "2024-01-11",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腰痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0053",
+        "hospital_id": "H202400053",
+        "record_date": "2024-01-12",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肾绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0053",
+        "hospital_id": "H202400053",
+        "record_date": "2024-01-13",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肾绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0054",
+    "hospital_id": "H202400054",
+    "admit_date": "2024-01-21",
+    "discharge_date": "2024-01-31",
+    "main_diagnosis": "脑梗死 I63.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0054",
+        "hospital_id": "H202400054",
+        "record_date": "2024-01-21",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因偏瘫入院",
+          "查体：偏瘫阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0054",
+        "hospital_id": "H202400054",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，言语不清不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0054",
+        "hospital_id": "H202400054",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，偏瘫不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0054",
+        "hospital_id": "H202400054",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，偏瘫不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0055",
+    "hospital_id": "H202400055",
+    "admit_date": "2024-01-05",
+    "discharge_date": "2024-01-11",
+    "main_diagnosis": "泌尿系结石 N20.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0055",
+        "hospital_id": "H202400055",
+        "record_date": "2024-01-05",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因血尿入院",
+          "查体：血尿阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0055",
+        "hospital_id": "H202400055",
+        "record_date": "2024-01-06",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肾绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0055",
+        "hospital_id": "H202400055",
+        "record_date": "2024-01-07",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腰痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0055",
+        "hospital_id": "H202400055",
+        "record_date": "2024-01-08",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腰痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0055",
+        "hospital_id": "H202400055",
+        "record_date": "2024-01-09",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肾绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0055",
+        "hospital_id": "H202400055",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血尿不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0056",
+    "hospital_id": "H202400056",
+    "admit_date": "2024-01-05",
+    "discharge_date": "2024-01-13",
+    "main_diagnosis": "胆囊结石 K80.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0056",
+        "hospital_id": "H202400056",
+        "record_date": "2024-01-05",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因胆绞痛入院",
+          "查体：胆绞痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0056",
+        "hospital_id": "H202400056",
+        "record_date": "2024-01-06",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆囊不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0056",
+        "hospital_id": "H202400056",
+        "record_date": "2024-01-07",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0056",
+        "hospital_id": "H202400056",
+        "record_date": "2024-01-08",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，结石不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0057",
+    "hospital_id": "H202400057",
+    "admit_date": "2024-01-18",
+    "discharge_date": "2024-01-27",
+    "main_diagnosis": "脑梗死 I63.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0057",
+        "hospital_id": "H202400057",
+        "record_date": "2024-01-18",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因言语不清入院",
+          "查体：言语不清阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0057",
+        "hospital_id": "H202400057",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，偏瘫不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0057",
+        "hospital_id": "H202400057",
+        "record_date": "2024-01-20",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，CT不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0057",
+        "hospital_id": "H202400057",
+        "record_date": "2024-01-21",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，偏瘫不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0057",
+        "hospital_id": "H202400057",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脑梗不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0057",
+        "hospital_id": "H202400057",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脑梗不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0058",
+    "hospital_id": "H202400058",
+    "admit_date": "2024-01-27",
+    "discharge_date": "2024-02-10",
+    "main_diagnosis": "高血压 I10",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0058",
+        "hospital_id": "H202400058",
+        "record_date": "2024-01-27",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因高血压入院",
+          "查体：高血压阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0058",
+        "hospital_id": "H202400058",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，舒张压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0058",
+        "hospital_id": "H202400058",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，高血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0058",
+        "hospital_id": "H202400058",
+        "record_date": "2024-01-30",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，收缩压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0058",
+        "hospital_id": "H202400058",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，舒张压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0058",
+        "hospital_id": "H202400058",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，舒张压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0059",
+    "hospital_id": "H202400059",
+    "admit_date": "2024-01-23",
+    "discharge_date": "2024-02-02",
+    "main_diagnosis": "腹股沟疝 K40.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0059",
+        "hospital_id": "H202400059",
+        "record_date": "2024-01-23",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因可复性入院",
+          "查体：可复性阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0059",
+        "hospital_id": "H202400059",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疝不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0059",
+        "hospital_id": "H202400059",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，嵌顿不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0059",
+        "hospital_id": "H202400059",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，嵌顿不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0060",
+    "hospital_id": "H202400060",
+    "admit_date": "2024-01-11",
+    "discharge_date": "2024-01-19",
+    "main_diagnosis": "带状疱疹 B02.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0060",
+        "hospital_id": "H202400060",
+        "record_date": "2024-01-11",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因疱疹入院",
+          "查体：疱疹阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0060",
+        "hospital_id": "H202400060",
+        "record_date": "2024-01-12",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疼痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0060",
+        "hospital_id": "H202400060",
+        "record_date": "2024-01-13",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疼痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0060",
+        "hospital_id": "H202400060",
+        "record_date": "2024-01-14",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疼痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0061",
+    "hospital_id": "H202400061",
+    "admit_date": "2024-01-18",
+    "discharge_date": "2024-02-01",
+    "main_diagnosis": "带状疱疹 B02.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0061",
+        "hospital_id": "H202400061",
+        "record_date": "2024-01-18",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因疱疹入院",
+          "查体：疱疹阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0061",
+        "hospital_id": "H202400061",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疼痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0061",
+        "hospital_id": "H202400061",
+        "record_date": "2024-01-20",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疱疹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0061",
+        "hospital_id": "H202400061",
+        "record_date": "2024-01-21",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疼痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0061",
+        "hospital_id": "H202400061",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，皮疹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0061",
+        "hospital_id": "H202400061",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疼痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0062",
+    "hospital_id": "H202400062",
+    "admit_date": "2024-01-21",
+    "discharge_date": "2024-02-04",
+    "main_diagnosis": "急性胆囊炎 K81.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0062",
+        "hospital_id": "H202400062",
+        "record_date": "2024-01-21",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因压痛入院",
+          "查体：压痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0062",
+        "hospital_id": "H202400062",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胆囊不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0062",
+        "hospital_id": "H202400062",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0063",
+    "hospital_id": "H202400063",
+    "admit_date": "2024-01-07",
+    "discharge_date": "2024-01-19",
+    "main_diagnosis": "痔 K64.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0063",
+        "hospital_id": "H202400063",
+        "record_date": "2024-01-07",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因脱出入院",
+          "查体：脱出阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0063",
+        "hospital_id": "H202400063",
+        "record_date": "2024-01-08",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脱出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0063",
+        "hospital_id": "H202400063",
+        "record_date": "2024-01-09",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脱出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0063",
+        "hospital_id": "H202400063",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脱出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0064",
+    "hospital_id": "H202400064",
+    "admit_date": "2024-01-30",
+    "discharge_date": "2024-02-13",
+    "main_diagnosis": "急性支气管炎 J20.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0064",
+        "hospital_id": "H202400064",
+        "record_date": "2024-01-30",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因支气管入院",
+          "查体：支气管阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0064",
+        "hospital_id": "H202400064",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，咳痰不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0064",
+        "hospital_id": "H202400064",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，咳痰不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0065",
+    "hospital_id": "H202400065",
+    "admit_date": "2024-01-23",
+    "discharge_date": "2024-02-01",
+    "main_diagnosis": "脑梗死 I63.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0065",
+        "hospital_id": "H202400065",
+        "record_date": "2024-01-23",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因CT入院",
+          "查体：CT阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0065",
+        "hospital_id": "H202400065",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脑梗不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0065",
+        "hospital_id": "H202400065",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脑梗不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0066",
+    "hospital_id": "H202400066",
+    "admit_date": "2024-01-15",
+    "discharge_date": "2024-01-26",
+    "main_diagnosis": "腰椎间盘突出 M51.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0066",
+        "hospital_id": "H202400066",
+        "record_date": "2024-01-15",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因突出入院",
+          "查体：突出阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0066",
+        "hospital_id": "H202400066",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，突出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0066",
+        "hospital_id": "H202400066",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，间盘不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0067",
+    "hospital_id": "H202400067",
+    "admit_date": "2024-01-24",
+    "discharge_date": "2024-02-03",
+    "main_diagnosis": "泌尿系结石 N20.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0067",
+        "hospital_id": "H202400067",
+        "record_date": "2024-01-24",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因血尿入院",
+          "查体：血尿阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0067",
+        "hospital_id": "H202400067",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肾绞痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0067",
+        "hospital_id": "H202400067",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，结石不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0068",
+    "hospital_id": "H202400068",
+    "admit_date": "2024-01-28",
+    "discharge_date": "2024-02-02",
+    "main_diagnosis": "肺栓塞 I26.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0068",
+        "hospital_id": "H202400068",
+        "record_date": "2024-01-28",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因呼吸困难入院",
+          "查体：呼吸困难阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0068",
+        "hospital_id": "H202400068",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，呼吸困难不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0068",
+        "hospital_id": "H202400068",
+        "record_date": "2024-01-30",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺栓塞不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0068",
+        "hospital_id": "H202400068",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，D-二聚体不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0069",
+    "hospital_id": "H202400069",
+    "admit_date": "2024-01-14",
+    "discharge_date": "2024-01-23",
+    "main_diagnosis": "脑梗死 I63.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0069",
+        "hospital_id": "H202400069",
+        "record_date": "2024-01-14",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因脑梗入院",
+          "查体：脑梗阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0069",
+        "hospital_id": "H202400069",
+        "record_date": "2024-01-15",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，偏瘫不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0069",
+        "hospital_id": "H202400069",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，偏瘫不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0069",
+        "hospital_id": "H202400069",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脑梗不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0069",
+        "hospital_id": "H202400069",
+        "record_date": "2024-01-18",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，言语不清不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0070",
+    "hospital_id": "H202400070",
+    "admit_date": "2024-01-27",
+    "discharge_date": "2024-02-02",
+    "main_diagnosis": "泌尿系结石 N20.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0070",
+        "hospital_id": "H202400070",
+        "record_date": "2024-01-27",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肾绞痛入院",
+          "查体：肾绞痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0070",
+        "hospital_id": "H202400070",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腰痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0070",
+        "hospital_id": "H202400070",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，结石不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0071",
+    "hospital_id": "H202400071",
+    "admit_date": "2024-01-21",
+    "discharge_date": "2024-01-28",
+    "main_diagnosis": "急性胰腺炎 K85.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0071",
+        "hospital_id": "H202400071",
+        "record_date": "2024-01-21",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因淀粉酶入院",
+          "查体：淀粉酶阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0071",
+        "hospital_id": "H202400071",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胰腺不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0071",
+        "hospital_id": "H202400071",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腹痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0071",
+        "hospital_id": "H202400071",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腹痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0072",
+    "hospital_id": "H202400072",
+    "admit_date": "2024-01-08",
+    "discharge_date": "2024-01-18",
+    "main_diagnosis": "胃食管反流病 K21.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0072",
+        "hospital_id": "H202400072",
+        "record_date": "2024-01-08",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因胃酸入院",
+          "查体：胃酸阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0072",
+        "hospital_id": "H202400072",
+        "record_date": "2024-01-09",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，烧心不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0072",
+        "hospital_id": "H202400072",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胃酸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0073",
+    "hospital_id": "H202400073",
+    "admit_date": "2024-01-23",
+    "discharge_date": "2024-01-31",
+    "main_diagnosis": "社区获得性肺炎 J18.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0073",
+        "hospital_id": "H202400073",
+        "record_date": "2024-01-23",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肺炎入院",
+          "查体：肺炎阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0073",
+        "hospital_id": "H202400073",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺炎不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0073",
+        "hospital_id": "H202400073",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，发热不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0073",
+        "hospital_id": "H202400073",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，发热不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0073",
+        "hospital_id": "H202400073",
+        "record_date": "2024-01-27",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺部阴影不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0073",
+        "hospital_id": "H202400073",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺炎不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0074",
+    "hospital_id": "H202400074",
+    "admit_date": "2024-01-31",
+    "discharge_date": "2024-02-11",
+    "main_diagnosis": "高血压 I10",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0074",
+        "hospital_id": "H202400074",
+        "record_date": "2024-01-31",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因收缩压入院",
+          "查体：收缩压阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0074",
+        "hospital_id": "H202400074",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，高血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0074",
+        "hospital_id": "H202400074",
+        "record_date": "2024-02-02",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0074",
+        "hospital_id": "H202400074",
+        "record_date": "2024-02-03",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，高血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0074",
+        "hospital_id": "H202400074",
+        "record_date": "2024-02-04",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，高血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0074",
+        "hospital_id": "H202400074",
+        "record_date": "2024-02-05",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0075",
+    "hospital_id": "H202400075",
+    "admit_date": "2024-01-13",
+    "discharge_date": "2024-01-19",
+    "main_diagnosis": "急性心肌梗死 I21.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0075",
+        "hospital_id": "H202400075",
+        "record_date": "2024-01-13",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肌钙蛋白入院",
+          "查体：肌钙蛋白阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0075",
+        "hospital_id": "H202400075",
+        "record_date": "2024-01-14",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肌钙蛋白不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0075",
+        "hospital_id": "H202400075",
+        "record_date": "2024-01-15",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，心肌不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0075",
+        "hospital_id": "H202400075",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，心肌不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0076",
+    "hospital_id": "H202400076",
+    "admit_date": "2024-01-21",
+    "discharge_date": "2024-01-28",
+    "main_diagnosis": "结肠癌 C18.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0076",
+        "hospital_id": "H202400076",
+        "record_date": "2024-01-21",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因便血入院",
+          "查体：便血阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0076",
+        "hospital_id": "H202400076",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肠镜不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0076",
+        "hospital_id": "H202400076",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，癌不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0076",
+        "hospital_id": "H202400076",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，癌不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0076",
+        "hospital_id": "H202400076",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肠镜不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0076",
+        "hospital_id": "H202400076",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肠镜不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0077",
+    "hospital_id": "H202400077",
+    "admit_date": "2024-01-15",
+    "discharge_date": "2024-01-28",
+    "main_diagnosis": "住院期间某种情况 Z98.8",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0077",
+        "hospital_id": "H202400077",
+        "record_date": "2024-01-15",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因常规检查入院",
+          "查体无明显异常",
+          ""
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0077",
+        "hospital_id": "H202400077",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0077",
+        "hospital_id": "H202400077",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0077",
+        "hospital_id": "H202400077",
+        "record_date": "2024-01-18",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0078",
+    "hospital_id": "H202400078",
+    "admit_date": "2024-01-14",
+    "discharge_date": "2024-01-24",
+    "main_diagnosis": "腔隙性脑梗死 I63.8",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0078",
+        "hospital_id": "H202400078",
+        "record_date": "2024-01-14",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因脑梗入院",
+          "查体：脑梗阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0078",
+        "hospital_id": "H202400078",
+        "record_date": "2024-01-15",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脑梗不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0078",
+        "hospital_id": "H202400078",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，头晕不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0079",
+    "hospital_id": "H202400079",
+    "admit_date": "2024-01-01",
+    "discharge_date": "2024-01-11",
+    "main_diagnosis": "痔 K64.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0079",
+        "hospital_id": "H202400079",
+        "record_date": "2024-01-01",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肛门入院",
+          "查体：肛门阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0079",
+        "hospital_id": "H202400079",
+        "record_date": "2024-01-02",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脱出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0079",
+        "hospital_id": "H202400079",
+        "record_date": "2024-01-03",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，便血不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0079",
+        "hospital_id": "H202400079",
+        "record_date": "2024-01-04",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肛门不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0079",
+        "hospital_id": "H202400079",
+        "record_date": "2024-01-05",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，痔不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0079",
+        "hospital_id": "H202400079",
+        "record_date": "2024-01-06",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，痔不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0080",
+    "hospital_id": "H202400080",
+    "admit_date": "2024-01-22",
+    "discharge_date": "2024-02-01",
+    "main_diagnosis": "腔隙性脑梗死 I63.8",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0080",
+        "hospital_id": "H202400080",
+        "record_date": "2024-01-22",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因CT入院",
+          "查体：CT阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0080",
+        "hospital_id": "H202400080",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，头晕不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0080",
+        "hospital_id": "H202400080",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腔隙不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0080",
+        "hospital_id": "H202400080",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，头晕不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0080",
+        "hospital_id": "H202400080",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，CT不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0081",
+    "hospital_id": "H202400081",
+    "admit_date": "2024-01-10",
+    "discharge_date": "2024-01-19",
+    "main_diagnosis": "社区获得性肺炎 J18.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0081",
+        "hospital_id": "H202400081",
+        "record_date": "2024-01-10",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肺部阴影入院",
+          "查体：肺部阴影阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0081",
+        "hospital_id": "H202400081",
+        "record_date": "2024-01-11",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，发热不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0081",
+        "hospital_id": "H202400081",
+        "record_date": "2024-01-12",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，咳嗽不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0081",
+        "hospital_id": "H202400081",
+        "record_date": "2024-01-13",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺炎不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0081",
+        "hospital_id": "H202400081",
+        "record_date": "2024-01-14",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺部阴影不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0081",
+        "hospital_id": "H202400081",
+        "record_date": "2024-01-15",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺部阴影不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0082",
+    "hospital_id": "H202400082",
+    "admit_date": "2024-01-25",
+    "discharge_date": "2024-01-30",
+    "main_diagnosis": "社区获得性肺炎 J18.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0082",
+        "hospital_id": "H202400082",
+        "record_date": "2024-01-25",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因肺部阴影入院",
+          "查体：肺部阴影阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0082",
+        "hospital_id": "H202400082",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺炎不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0082",
+        "hospital_id": "H202400082",
+        "record_date": "2024-01-27",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺部阴影不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0082",
+        "hospital_id": "H202400082",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，发热不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0082",
+        "hospital_id": "H202400082",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，发热不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0083",
+    "hospital_id": "H202400083",
+    "admit_date": "2024-01-08",
+    "discharge_date": "2024-01-21",
+    "main_diagnosis": "其他随诊检查 Z00.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0083",
+        "hospital_id": "H202400083",
+        "record_date": "2024-01-08",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因常规检查入院",
+          "查体无明显异常",
+          ""
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0083",
+        "hospital_id": "H202400083",
+        "record_date": "2024-01-09",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0083",
+        "hospital_id": "H202400083",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0083",
+        "hospital_id": "H202400083",
+        "record_date": "2024-01-11",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0083",
+        "hospital_id": "H202400083",
+        "record_date": "2024-01-12",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0084",
+    "hospital_id": "H202400084",
+    "admit_date": "2024-01-22",
+    "discharge_date": "2024-01-29",
+    "main_diagnosis": "肺栓塞 I26.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0084",
+        "hospital_id": "H202400084",
+        "record_date": "2024-01-22",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因呼吸困难入院",
+          "查体：呼吸困难阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0084",
+        "hospital_id": "H202400084",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肺栓塞不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0084",
+        "hospital_id": "H202400084",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胸痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0084",
+        "hospital_id": "H202400084",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，呼吸困难不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0085",
+    "hospital_id": "H202400085",
+    "admit_date": "2024-01-14",
+    "discharge_date": "2024-01-21",
+    "main_diagnosis": "痔 K64.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0085",
+        "hospital_id": "H202400085",
+        "record_date": "2024-01-14",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因脱出入院",
+          "查体：脱出阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0085",
+        "hospital_id": "H202400085",
+        "record_date": "2024-01-15",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，痔不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0085",
+        "hospital_id": "H202400085",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，便血不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0085",
+        "hospital_id": "H202400085",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脱出不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0085",
+        "hospital_id": "H202400085",
+        "record_date": "2024-01-18",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肛门不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0086",
+    "hospital_id": "H202400086",
+    "admit_date": "2024-01-18",
+    "discharge_date": "2024-01-31",
+    "main_diagnosis": "糖尿病酮症酸中毒 E10.1",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0086",
+        "hospital_id": "H202400086",
+        "record_date": "2024-01-18",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因血糖入院",
+          "查体：血糖阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0086",
+        "hospital_id": "H202400086",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酮症不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0086",
+        "hospital_id": "H202400086",
+        "record_date": "2024-01-20",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酸中毒不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0086",
+        "hospital_id": "H202400086",
+        "record_date": "2024-01-21",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，糖尿病不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0086",
+        "hospital_id": "H202400086",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血糖不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0086",
+        "hospital_id": "H202400086",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，酸中毒不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0087",
+    "hospital_id": "H202400087",
+    "admit_date": "2024-01-09",
+    "discharge_date": "2024-01-23",
+    "main_diagnosis": "胃食管反流病 K21.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0087",
+        "hospital_id": "H202400087",
+        "record_date": "2024-01-09",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因胃酸入院",
+          "查体：胃酸阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0087",
+        "hospital_id": "H202400087",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，反流不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0087",
+        "hospital_id": "H202400087",
+        "record_date": "2024-01-11",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胃酸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0087",
+        "hospital_id": "H202400087",
+        "record_date": "2024-01-12",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，烧心不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0087",
+        "hospital_id": "H202400087",
+        "record_date": "2024-01-13",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，反流不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0088",
+    "hospital_id": "H202400088",
+    "admit_date": "2024-01-24",
+    "discharge_date": "2024-02-03",
+    "main_diagnosis": "带状疱疹 B02.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0088",
+        "hospital_id": "H202400088",
+        "record_date": "2024-01-24",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因带状入院",
+          "查体：带状阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0088",
+        "hospital_id": "H202400088",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，疱疹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0088",
+        "hospital_id": "H202400088",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，皮疹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0089",
+    "hospital_id": "H202400089",
+    "admit_date": "2024-01-03",
+    "discharge_date": "2024-01-09",
+    "main_diagnosis": "腰椎间盘突出 M51.2",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0089",
+        "hospital_id": "H202400089",
+        "record_date": "2024-01-03",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因腰痛入院",
+          "查体：腰痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0089",
+        "hospital_id": "H202400089",
+        "record_date": "2024-01-04",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腰痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0089",
+        "hospital_id": "H202400089",
+        "record_date": "2024-01-05",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，间盘不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0090",
+    "hospital_id": "H202400090",
+    "admit_date": "2024-01-30",
+    "discharge_date": "2024-02-11",
+    "main_diagnosis": "其他随诊检查 Z00.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0090",
+        "hospital_id": "H202400090",
+        "record_date": "2024-01-30",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因常规检查入院",
+          "查体无明显异常",
+          ""
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0090",
+        "hospital_id": "H202400090",
+        "record_date": "2024-01-31",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0090",
+        "hospital_id": "H202400090",
+        "record_date": "2024-02-01",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者一般情况可，继续观察"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0091",
+    "hospital_id": "H202400091",
+    "admit_date": "2024-01-22",
+    "discharge_date": "2024-02-02",
+    "main_diagnosis": "急性阑尾炎 K35.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0091",
+        "hospital_id": "H202400091",
+        "record_date": "2024-01-22",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因阑尾入院",
+          "查体：阑尾阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0091",
+        "hospital_id": "H202400091",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，腹膜刺激征不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0091",
+        "hospital_id": "H202400091",
+        "record_date": "2024-01-24",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，右下腹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0092",
+    "hospital_id": "H202400092",
+    "admit_date": "2024-01-09",
+    "discharge_date": "2024-01-18",
+    "main_diagnosis": "高血压 I10",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0092",
+        "hospital_id": "H202400092",
+        "record_date": "2024-01-09",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因舒张压入院",
+          "查体：舒张压阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0092",
+        "hospital_id": "H202400092",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0092",
+        "hospital_id": "H202400092",
+        "record_date": "2024-01-11",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，舒张压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0092",
+        "hospital_id": "H202400092",
+        "record_date": "2024-01-12",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，收缩压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0092",
+        "hospital_id": "H202400092",
+        "record_date": "2024-01-13",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，舒张压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0092",
+        "hospital_id": "H202400092",
+        "record_date": "2024-01-14",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，血压不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0093",
+    "hospital_id": "H202400093",
+    "admit_date": "2024-01-18",
+    "discharge_date": "2024-01-27",
+    "main_diagnosis": "急性胰腺炎 K85.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0093",
+        "hospital_id": "H202400093",
+        "record_date": "2024-01-18",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因胰腺入院",
+          "查体：胰腺阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0093",
+        "hospital_id": "H202400093",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，淀粉酶不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0093",
+        "hospital_id": "H202400093",
+        "record_date": "2024-01-20",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脂肪酶不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0093",
+        "hospital_id": "H202400093",
+        "record_date": "2024-01-21",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胰腺不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0093",
+        "hospital_id": "H202400093",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，淀粉酶不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0093",
+        "hospital_id": "H202400093",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胰腺不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0094",
+    "hospital_id": "H202400094",
+    "admit_date": "2024-01-14",
+    "discharge_date": "2024-01-27",
+    "main_diagnosis": "带状疱疹 B02.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0094",
+        "hospital_id": "H202400094",
+        "record_date": "2024-01-14",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因疱疹入院",
+          "查体：疱疹阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0094",
+        "hospital_id": "H202400094",
+        "record_date": "2024-01-15",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，带状不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0094",
+        "hospital_id": "H202400094",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，带状不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0095",
+    "hospital_id": "H202400095",
+    "admit_date": "2024-01-24",
+    "discharge_date": "2024-02-07",
+    "main_diagnosis": "急性胆囊炎 K81.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0095",
+        "hospital_id": "H202400095",
+        "record_date": "2024-01-24",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因胆囊入院",
+          "查体：胆囊阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0095",
+        "hospital_id": "H202400095",
+        "record_date": "2024-01-25",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，墨菲征不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0095",
+        "hospital_id": "H202400095",
+        "record_date": "2024-01-26",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，压痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0096",
+    "hospital_id": "H202400096",
+    "admit_date": "2024-01-12",
+    "discharge_date": "2024-01-19",
+    "main_diagnosis": "胃食管反流病 K21.0",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0096",
+        "hospital_id": "H202400096",
+        "record_date": "2024-01-12",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因烧心入院",
+          "查体：烧心阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0096",
+        "hospital_id": "H202400096",
+        "record_date": "2024-01-13",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，反流不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0096",
+        "hospital_id": "H202400096",
+        "record_date": "2024-01-14",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胸骨后不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0096",
+        "hospital_id": "H202400096",
+        "record_date": "2024-01-15",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胃酸不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0097",
+    "hospital_id": "H202400097",
+    "admit_date": "2024-01-15",
+    "discharge_date": "2024-01-24",
+    "main_diagnosis": "结肠癌 C18.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0097",
+        "hospital_id": "H202400097",
+        "record_date": "2024-01-15",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因癌入院",
+          "查体：癌阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0097",
+        "hospital_id": "H202400097",
+        "record_date": "2024-01-16",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肠镜不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0097",
+        "hospital_id": "H202400097",
+        "record_date": "2024-01-17",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肠镜不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0097",
+        "hospital_id": "H202400097",
+        "record_date": "2024-01-18",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，癌不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0097",
+        "hospital_id": "H202400097",
+        "record_date": "2024-01-19",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，便血不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0097",
+        "hospital_id": "H202400097",
+        "record_date": "2024-01-20",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，肠镜不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0098",
+    "hospital_id": "H202400098",
+    "admit_date": "2024-01-19",
+    "discharge_date": "2024-01-29",
+    "main_diagnosis": "带状疱疹 B02.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0098",
+        "hospital_id": "H202400098",
+        "record_date": "2024-01-19",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因皮疹入院",
+          "查体：皮疹阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0098",
+        "hospital_id": "H202400098",
+        "record_date": "2024-01-20",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，带状不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0098",
+        "hospital_id": "H202400098",
+        "record_date": "2024-01-21",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，带状不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0098",
+        "hospital_id": "H202400098",
+        "record_date": "2024-01-22",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，皮疹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0098",
+        "hospital_id": "H202400098",
+        "record_date": "2024-01-23",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，皮疹不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0099",
+    "hospital_id": "H202400099",
+    "admit_date": "2024-01-27",
+    "discharge_date": "2024-02-04",
+    "main_diagnosis": "急性心肌梗死 I21.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0099",
+        "hospital_id": "H202400099",
+        "record_date": "2024-01-27",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因心肌入院",
+          "查体：心肌阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0099",
+        "hospital_id": "H202400099",
+        "record_date": "2024-01-28",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，心肌不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0099",
+        "hospital_id": "H202400099",
+        "record_date": "2024-01-29",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胸痛不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "P0100",
+    "hospital_id": "H202400100",
+    "admit_date": "2024-01-09",
+    "discharge_date": "2024-01-14",
+    "main_diagnosis": "急性胰腺炎 K85.9",
+    "other_diagnoses": [],
+    "progress_notes": [
+      {
+        "patient_id": "P0100",
+        "hospital_id": "H202400100",
+        "record_date": "2024-01-09",
+        "note_type": "首次病程",
+        "paragraphs": [
+          "患者因腹痛入院",
+          "查体：腹痛阳性",
+          "既往史：平素体健"
+        ],
+        "paragraph_types": [
+          "CURRENT",
+          "CURRENT",
+          "HISTORY"
+        ]
+      },
+      {
+        "patient_id": "P0100",
+        "hospital_id": "H202400100",
+        "record_date": "2024-01-10",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，胰腺不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      },
+      {
+        "patient_id": "P0100",
+        "hospital_id": "H202400100",
+        "record_date": "2024-01-11",
+        "note_type": "日常病程",
+        "paragraphs": [
+          "患者诉症状减轻，脂肪酶不明显"
+        ],
+        "paragraph_types": [
+          "CURRENT"
+        ]
+      }
+    ]
+  }
+]

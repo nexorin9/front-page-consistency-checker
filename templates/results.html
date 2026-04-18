@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>核查结果 - 病案首页诊断依据一致性核查</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>病案首页诊断依据一致性核查结果</h1>
+            <a href="/" class="btn-back">返回上传</a>
+        </header>
+
+        <main>
+            {% if summary %}
+            <div class="summary-cards">
+                <div class="card total">
+                    <span class="card-label">总记录</span>
+                    <span class="card-value">{{ summary.total }}</span>
+                </div>
+                <div class="card pass">
+                    <span class="card-label">有依据</span>
+                    <span class="card-value">{{ summary.has_evidence }}</span>
+                </div>
+                <div class="card warn">
+                    <span class="card-label">可疑无依据</span>
+                    <span class="card-value">{{ summary.suspicious }}</span>
+                </div>
+                <div class="card skip">
+                    <span class="card-label">非疾病诊断</span>
+                    <span class="card-value">{{ summary.skipped }}</span>
+                </div>
+            </div>
+            {% endif %}
+
+            <div class="export-actions">
+                <button class="btn-export" onclick="exportCSV()">导出 CSV</button>
+                <button class="btn-export" onclick="exportJSON()">导出 JSON</button>
+            </div>
+
+            {% if results %}
+            <div class="table-container">
+                <table class="ledger-table">
+                    <thead>
+                        <tr>
+                            <th>患者ID</th>
+                            <th>住院号</th>
+                            <th>入院日期</th>
+                            <th>主诊断</th>
+                            <th>判定结果</th>
+                            <th>命中关键词</th>
+                            <th>病程日期</th>
+                            <th>核查建议</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for r in results %}
+                        <tr>
+                            <td>{{ r.get('患者ID', '') }}</td>
+                            <td>{{ r.get('住院号', '') }}</td>
+                            <td>{{ r.get('入院日期', '') }}</td>
+                            <td>{{ r.get('主诊断', '') }}</td>
+                            <td>
+                                {% if r.get('判定结果') == '有依据' %}
+                                <span class="status-badge status-pass">有依据</span>
+                                {% elif r.get('判定结果') == '可疑无依据' %}
+                                <span class="status-badge status-warn">可疑无依据</span>
+                                {% else %}
+                                <span class="status-badge status-skip">{{ r.get('判定结果', '') }}</span>
+                                {% endif %}
+                            </td>
+                            <td>{{ r.get('命中关键词', '') }}</td>
+                            <td>{{ r.get('病程日期', '') }}</td>
+                            <td>{{ r.get('核查建议', '') }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+            <div class="no-results">
+                <p>未检测到记录，请检查上传的文件格式是否正确。</p>
+            </div>
+            {% endif %}
+        </main>
+
+        <footer>
+            <p>纯规则引擎 | 无LLM幻觉风险 | 适用场景：病案科、医务科、医保办</p>
+        </footer>
+    </div>
+
+    <script>
+        function exportCSV() {
+            const table = document.querySelector('.ledger-table');
+            if (!table) return;
+
+            let csv = [];
+            const rows = table.querySelectorAll('tr');
+            rows.forEach(row => {
+                const cols = row.querySelectorAll('td, th');
+                const rowData = [];
+                cols.forEach(col => {
+                    let text = col.innerText.replace(/"/g, '""');
+                    // 移除状态标签的HTML
+                    text = text.replace(/^(有依据|可疑无依据|非疾病诊断-跳过)$/, function(match) {
+                        return match;
+                    });
+                    rowData.push('"' + text + '"');
+                });
+                csv.push(rowData.join(','));
+            });
+
+            const blob = new Blob(['\ufeff' + csv.join('\n')], { type: 'text/csv;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = '核查结果_' + new Date().toISOString().slice(0,10) + '.csv';
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function exportJSON() {
+            const results = {{ results|tojson|safe }};
+            const blob = new Blob([JSON.stringify(results, null, 2)], { type: 'application/json;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = '核查结果_' + new Date().toISOString().slice(0,10) + '.json';
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
